@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>&lt;model-viewer&gt; template</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+
+<!-- APPLE THEME -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: 'Nunito', sans-serif;
+        background-color: #FFF8E9;
+        color: #477A35;
+    }
+
+    h1, h2, h3 {
+        font-family: 'Fredoka', sans-serif;
+        color: #5A9B3D;
+    }
+
+    button {
+        font-family: 'Nunito', sans-serif;
+        background-color: #B8E986;
+        color: #477A35;
+        border: 2px solid #8CCB62;
+        border-radius: 20px;
+        font-weight: 800;
+        padding: 10px 18px;
+        cursor: pointer;
+        transition: 0.2s ease;
+    }
+
+    button:hover {
+        background-color: #F8C9C6;
+        transform: translateY(-2px);
+    }
+
+   
+<style>
+    /* APPLE GREEN HOTSPOTS */
+    .Hotspot {
+        background: #B8E986 !important;
+        border: 2px solid #78A94F !important;
+        border-radius: 50% !important;
+        box-shadow: 0 2px 8px rgba(71,122,53,0.25) !important;
+        padding: 0 !important;
+        width: 18px;
+        height: 18px;
+        min-width: 18px;
+        min-height: 18px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    /* HOVER EFFECT */
+    .Hotspot:hover {
+        background: #F8C9C6 !important;
+        border-color: #E99B98 !important;
+        transform: scale(1.3);
+        box-shadow: 0 3px 12px rgba(71,122,53,0.3) !important;
+    }
+</style>
+</head>
+
+</style>
+</head>
+
+
+
+
+
+
+
+  </head>
+
+
+
+
+
+
+<script>
+function Btn01()
+{document.getElementById('gear').pause();
+document.getElementById('gear').animationName = "Paper Receipt(A031B14F-A55B-44FB-8940-5648F04F90E8)Action";
+document.getElementById('gear').play(); }
+function Btn02()
+{document.getElementById('gear').pause();
+document.getElementById('gear').animationName = "Button On";
+document.getElementById('gear').play(); }
+function Btn02()
+{document.getElementById('gear').pause();
+document.getElementById('gear').animationName = "Top(45950473-D2C5-4542-9735-0B9EBBA82485)Action";
+document.getElementById('gear').play(); }
+function pauseAnimation()
+{ document.getElementById('gear').pause(); }
+</script>
+
+
+
+
+
+
+  <body>
+    <!-- <model-viewer> HTML element -->
+    <model-viewer src="animated.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" camera-orbit="65.52deg 76.99deg 0.2645m" field-of-view="30deg" auto-rotate id="gear">
+
+
+<button class="Hotspot" slot="hotspot-2" data-position="-0.42447034401917527m 0.1062259998544971m 0.47289055826085863m" data-normal="0.06729935590787363m 0.6797483278519301m 0.7303512904602075m" data-visibility-attribute="visible" onMouseOver="addhotspot1()" onMouseOut="removehotspot1()">
+        <div class="HotspotAnnotation" id="hotspot1" style="visibility:hidden">Power Button</div>
+    </button>
+
+<button class="Hotspot" slot="hotspot-3" data-position="-0.42827217046646876m 0.13019417264251618m 0.38546723961317414m" data-normal="-0.03250561757963453m 0.9475848433432754m 0.31784642438112576m" data-visibility-attribute="visible" onMouseOver="addhotspot2()" onMouseOut="removehotspot2()">
+        <div class="HotspotAnnotation" id="hotspot2" style="visibility:hidden" >Cap</div>
+    </button>
+
+<button class="Hotspot" slot="hotspot-4" data-position="-0.3666165158124817m 0.028593506204488667m 0.4039410755814464m" data-normal="0.9956173176092001m -0.07355013827219954m 0.057762739173289966m" data-visibility-attribute="visible" onMouseOver="addhotspot3()" onMouseOut="removehotspot3()">
+        <div class="HotspotAnnotation" id="hotspot3" style="visibility:hidden">Print</div>
+    </button>
+
+<button class="Hotspot" slot="hotspot-5" data-position="-0.42718428262226654m 0.01330713055895505m 0.45397952818902376m" data-normal="-0.005427182598713013m 0.3649955792005461m 0.9309934333028878m" data-visibility-attribute="visible" onMouseOver="addhotspot4()" onMouseOut="removehotspot4()">
+        <div class="HotspotAnnotation" id="hotspot4" style="visibility:hidden">Charging Port</div>
+    </button>
+
+
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.png">
+      </div>
+
+
+
+
+
+
+<div class="controls" style="position:absolute; bottom:0px; left:200px">
+<div>Variant:
+<button onClick="VBtn01()">Green Apple</button>
+<button onClick="VBtn02()">Hot Pink Apple</button>
+<button onClick="VBtn03()">Red Orange Apple</button>
+</div>
+</div>
+
+
+
+
+<div style="position:absolute; bottom:0px; right:0px">
+<button onClick="setOrbit('90.64deg 89.56deg 0.3244m')">Front</button>
+<button onClick="setOrbit('91.37deg 0.0000573deg 0.3244m')">Top</button>
+<button onClick="setOrbit('92.1deg 180deg 0.3244m')">Bottom</button>
+</button>
+</div>
+
+
+
+
+
+
+<div class="controls" style="position: absolute; top: 0px; right: 0px"
+<div>Animation:
+<button id="default1Btn" onClick="Btn01()">Power ON
+</button>
+<button id="default2Btn" onClick="Btn02()">Print out
+</button>
+<button id="default2Btn" onClick="Btn03()">Refill
+</button>
+<button id="pauseBtn" onClick="pauseAnimation()">Pause Animation
+</button>
+</div>
+</div>
+
+
+
+    </model-viewer> 
+
+
+<script>
+function Btn01()
+{document.getElementById('gear').pause();
+document.getElementById('gear').animationName = "Button On";
+document.getElementById('gear').play(); }
+function Btn02()
+{document.getElementById('gear').pause();
+document.getElementById('gear').animationName = "Paper Receipt(A031B14F-A55B-44FB-8940-5648F04F90E8)Action";
+document.getElementById('gear').play(); }
+
+function Btn03()
+{document.getElementById('gear').pause();
+document.getElementById('gear').animationName = "Top(45950473-D2C5-4542-9735-0B9EBBA82485)Action";
+document.getElementById('gear').play(); }
+
+function pauseAnimation()
+{ document.getElementById('gear').pause(); }
+</script>
+
+
+
+<script>
+function playModel()
+{document.getElementById('gear').play({ repetitions: 0, pingpong: true});}
+</script>
+
+
+<script>
+function VBtn01() {
+document.getElementById('gear').variantName = "V1"; }
+function VBtn02() {
+document.getElementById('gear').variantName = "V2";}
+function VBtn03() {
+document.getElementById('gear').variantName = "V3";}
+</script>
+
+
+
+
+
+<script>
+function setOrbit(orbit)
+{document.getElementById('gear').cameraOrbit = orbit;}
+</script>
+
+
+
+<script>
+
+function addhotspot1(){
+document.getElementById("hotspot1").style.visibility="visible"
+}
+function removehotspot1(){
+document.getElementById("hotspot1").style.visibility="hidden";
+}
+
+function addhotspot2(){
+document.getElementById("hotspot2").style.visibility="visible"
+}
+function removehotspot2(){
+document.getElementById("hotspot2").style.visibility="hidden";
+}
+
+function addhotspot3(){
+document.getElementById("hotspot3").style.visibility="visible"
+}
+function removehotspot3(){
+document.getElementById("hotspot3").style.visibility="hidden";
+}
+
+
+function addhotspot4(){
+document.getElementById("hotspot4").style.visibility="visible"
+}
+function removehotspot4(){
+document.getElementById("hotspot4").style.visibility="hidden";
+}
+
+
+</script>
+
+
+
+ 
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+  </body>
+</html>
